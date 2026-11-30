@@ -216,7 +216,6 @@ in
     "${config.home.homeDirectory}/.krew/bin"
   ];
 
-  programs.java.enable = true;
   programs.go = {
     env = {
       GOPATH = "Repos/open-source/others/gopath";

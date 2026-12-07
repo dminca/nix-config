@@ -68,6 +68,7 @@ in
     ########################
     # cloud-native tooling #
     ########################
+    docker-credential-helpers
     kubectl
     kubectl-neat
     kubectl-images

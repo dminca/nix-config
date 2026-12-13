@@ -6,10 +6,6 @@
   system.primaryUser = "dminca";
 
   homelab.ziggity.enable = true;
-  homelab.ai.hermes = {
-    enable = false;
-    openrouter.enable = true;
-  };
   homebrew = {
     enable = true;
     onActivation = {

@@ -17,10 +17,6 @@
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    hermes-agent = {
-      url = "github:NousResearch/hermes-agent";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     disko.url = "github:nix-community/disko";
     disko.inputs.nixpkgs.follows = "nixpkgs";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
@@ -173,7 +169,6 @@
             modules = [
               ./modules/ziggity
               ./modules/radicle-backup
-              ./modules/hermes-agent
               ./hosts/common/system.nix
               ./hosts/${hostname}/system.nix
             ];

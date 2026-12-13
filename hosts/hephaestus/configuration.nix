@@ -166,11 +166,6 @@ in
     };
   };
 
-  homelab.ai.hermes = {
-    enable = false;
-    openrouter.enable = true;
-  };
-
   homelab.ziggity.enable = true;
 
   home-manager = {

@@ -92,7 +92,6 @@ in
     crane
     kluctl
     vault
-    container
     ########
     # Apps #
     ########

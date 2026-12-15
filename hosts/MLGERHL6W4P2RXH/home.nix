@@ -78,7 +78,7 @@ in
     kustomize_4
     kubeseal
     kubelogin-oidc
-    minio-client
+    rclone
     helm-ls
     helm-docs
     fx

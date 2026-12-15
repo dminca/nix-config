@@ -57,7 +57,7 @@ in
 
     enableWordJumpBindings = lib.mkOption {
       type = lib.types.bool;
-      default = pkgs.stdenv.isDarwin;
+      default = pkgs.stdenv.hostPlatform.isDarwin;
       description = "Whether to enable word-jump keybindings in WezTerm.";
     };
 
@@ -76,7 +76,7 @@ in
         "OPT"
         "CTRL"
       ];
-      default = if pkgs.stdenv.isDarwin then "OPT" else "ALT";
+      default = if pkgs.stdenv.hostPlatform.isDarwin then "OPT" else "ALT";
       description = "Modifier for word-jump bindings in WezTerm.";
     };
   };

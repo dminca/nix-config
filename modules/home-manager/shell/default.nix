@@ -25,7 +25,8 @@ in
     programs.fzf = {
       enable = true;
       enableZshIntegration = true;
-      fileWidgetCommand = "fd --type file --follow --hidden --exclude .git";
+      fileWidget.command = "fd --type file --follow --hidden --exclude .git";
+      historyWidget.zsh.command = "";
     };
 
     programs.zoxide = {

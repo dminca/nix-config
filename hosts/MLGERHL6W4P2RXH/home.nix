@@ -96,7 +96,7 @@ in
     ########
     # Apps #
     ########
-    jetbrains.idea
+    intellij-idea
     drawio
   ];
 

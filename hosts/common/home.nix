@@ -24,7 +24,6 @@
     sipcalc
     hugo
     openssl
-    operator-sdk
     gum
     ########
     # Apps #

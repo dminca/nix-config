@@ -61,7 +61,6 @@ in
     gh
     fluxcd
     just
-    istioctl
     witr
     popeye
     inputs.sofka.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -85,9 +84,6 @@ in
     (google-cloud-sdk.withExtraComponents [ google-cloud-sdk.components.gke-gcloud-auth-plugin ])
     opentofu
     tofu-ls
-    terraform
-    terraform-ls
-    terraform-docs
     tflint
     crane
     kluctl

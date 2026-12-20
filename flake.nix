@@ -110,9 +110,6 @@
           hasHardwareConfig = false;
           useDisko = false;
         };
-        lw-nixos-01 = {
-          system = "x86_64-linux";
-        };
         ic-nixos-01 = {
           system = "x86_64-linux";
         };

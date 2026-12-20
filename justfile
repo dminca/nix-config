@@ -32,14 +32,12 @@ _deploy-nixos-local host:
 
 nc: (_deploy-nixos "nc-nixos-01" "nc-nixos-01.home.arpa")
 kc: (_deploy-nixos "kc-nixos-01" "kc-nixos-01.home.arpa")
-lw: (_deploy-nixos "lw-nixos-01" "lw-nixos-01.home.arpa")
 ic: (_deploy-nixos "ic-nixos-01" "ic-nixos-01.home.arpa")
 rp: (_deploy-nixos "rp-nixos-01" "rp-nixos-01.home.arpa")
 mon: (_deploy-nixos "mon-nixos-01" "mon-nixos-01.home.arpa")
 hs: (_deploy-nixos "hs-nixos-01" "hs-nixos-01.home.arpa")
 hephaestus: (_deploy-nixos "hephaestus" "192.168.178.87")
 hephaestus-local: (_deploy-nixos-local "hephaestus")
-notes: (_deploy-nixos "notes-nixos-01" "notes-nixos-01.home.arpa")
 rss: (_deploy-nixos "rss-nixos-01" "rss-nixos-01.home.arpa")
 
 _deploy-macos target:
@@ -53,7 +51,7 @@ macos:
     @just _deploy-macos "{{_target_macos}}"
 
 upgrade-vms:
-    for h in mon rp hs notes rss ic kc nc lw; do just $h; just $h; done
+    for h in mon rp hs rss ic kc nc; do just $h; just $h; done
 
 update:
     {{nix}} flake update

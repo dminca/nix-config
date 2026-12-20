@@ -96,22 +96,6 @@
           }
         '';
       };
-      "lw.mrbl.dedyn.io" = {
-        extraConfig = ''
-          log {
-            output stderr
-            format json
-          }
-
-          reverse_proxy lw-nixos-01.home.arpa:3000 {
-            header_up Host {host}
-            header_up X-Real-IP {remote_host}
-            header_up X-Forwarded-For {remote_host}
-            header_up X-Forwarded-Proto {scheme}
-            header_up X-Forwarded-Host {host}
-          }
-        '';
-      };
       "ic.mrbl.dedyn.io" = {
         extraConfig = ''
           log {
@@ -166,22 +150,6 @@
           }
 
           reverse_proxy hs-nixos-01.home.arpa:4433 {
-            header_up Host {host}
-            header_up X-Real-IP {remote_host}
-            header_up X-Forwarded-For {remote_host}
-            header_up X-Forwarded-Proto {scheme}
-            header_up X-Forwarded-Host {host}
-          }
-        '';
-      };
-      "notes.mrbl.dedyn.io" = {
-        extraConfig = ''
-          log {
-            output stderr
-            format json
-          }
-
-          reverse_proxy notes-nixos-01.home.arpa:5230 {
             header_up Host {host}
             header_up X-Real-IP {remote_host}
             header_up X-Forwarded-For {remote_host}

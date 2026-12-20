@@ -2,17 +2,17 @@
   "assets": {
     "aarch64-darwin": {
       "file": "rad-backup-aarch64-apple-darwin.tar.gz",
-      "hash": "sha256-l+6RBZ2Y1ohCC3TC+OJrFW5azM+p2b03Rw31POqu8MI=",
-      "url": "https://github.com/maninak/radicle-backup/releases/download/v0.5.0/rad-backup-aarch64-apple-darwin.tar.gz"
+      "hash": "sha256-DNzchYXuQXpDmwwXCiPRdI0qqo+yX4OF/mfiD1cEqew=",
+      "url": "https://github.com/maninak/radicle-backup/releases/download/v0.6.1/rad-backup-aarch64-apple-darwin.tar.gz"
     },
     "x86_64-linux": {
       "file": "rad-backup-x86_64-unknown-linux-musl.tar.gz",
-      "hash": "sha256-XaS0ny0kviOwtnEgeuXGT80SBipxwzsBguj4bUZI6W4=",
-      "url": "https://github.com/maninak/radicle-backup/releases/download/v0.5.0/rad-backup-x86_64-unknown-linux-musl.tar.gz"
+      "hash": "sha256-3H2COXWpXK7m6eZecKiJB2h9MrJ3qEJcSVoZtwcanuk=",
+      "url": "https://github.com/maninak/radicle-backup/releases/download/v0.6.1/rad-backup-x86_64-unknown-linux-musl.tar.gz"
     }
   },
   "kind": "github-release",
   "repo": "maninak/radicle-backup",
   "tagPrefix": "v",
-  "version": "0.5.0"
+  "version": "0.6.1"
 }

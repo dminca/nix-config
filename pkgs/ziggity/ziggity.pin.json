@@ -2,17 +2,17 @@
   "assets": {
     "aarch64-darwin": {
       "file": "ziggity-v{version}-aarch64-macos.tar.gz",
-      "hash": "sha256-oCS45MfWxjju4ibK2NcAGRW7a7lntXa0OUySIdE1X2o=",
-      "url": "https://github.com/simoarpe/ziggity/releases/download/v0.75.0/ziggity-v0.75.0-aarch64-macos.tar.gz"
+      "hash": "sha256-QgyFjrEVUW4bgnbIGNC7wy4aq8h6wuq0L8RagmseC5Q=",
+      "url": "https://github.com/simoarpe/ziggity/releases/download/v0.76.0/ziggity-v0.76.0-aarch64-macos.tar.gz"
     },
     "x86_64-linux": {
       "file": "ziggity-v{version}-x86_64-linux-musl.tar.gz",
-      "hash": "sha256-QtlfVmk9EFPMstYTQB3FrwgBCNUaK/mnvhdg45JVAFQ=",
-      "url": "https://github.com/simoarpe/ziggity/releases/download/v0.75.0/ziggity-v0.75.0-x86_64-linux-musl.tar.gz"
+      "hash": "sha256-nBjaJCxeDIDh9yJ9DP49ZrfTP5UcHuv22svNExxp6X0=",
+      "url": "https://github.com/simoarpe/ziggity/releases/download/v0.76.0/ziggity-v0.76.0-x86_64-linux-musl.tar.gz"
     }
   },
   "kind": "github-release",
   "repo": "simoarpe/ziggity",
   "tagPrefix": "v",
-  "version": "0.75.0"
+  "version": "0.76.0"
 }

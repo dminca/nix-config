@@ -1,8 +1,0 @@
-{
-  "addonId": "firefox@bramble.app",
-  "hash": "sha256-3g+h4j8PghjXjY65lyrqlLzRcRP69RXrQe8ON9msGQg=",
-  "kind": "amo",
-  "slug": "bramble",
-  "url": "https://addons.mozilla.org/firefox/downloads/file/5434595/bramble-1.48.0.xpi",
-  "version": "1.48.0"
-}

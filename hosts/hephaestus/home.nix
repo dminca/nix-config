@@ -6,7 +6,6 @@
 {
   imports = [
     ./git.nix
-    ../../modules/home-manager/firefox
     ../../modules/home-manager/zed
     ../../modules/home-manager/flow-tube
   ];

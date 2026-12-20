@@ -116,9 +116,6 @@
         mon-nixos-01 = {
           system = "x86_64-linux";
         };
-        notes-nixos-01 = {
-          system = "x86_64-linux";
-        };
         rss-nixos-01 = {
           system = "x86_64-linux";
         };

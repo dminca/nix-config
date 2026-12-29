@@ -28,9 +28,7 @@
       dbtype = "pgsql";
       dbname = "nextcloud";
       dbuser = "nextcloud";
-      adminpassFile = config.sops.secrets.nextcloud.path;
       dbhost = "/run/postgresql";
-      adminuser = "admin";
     };
     settings = {
       trusted_domains = [
@@ -106,12 +104,6 @@
     };
   };
 
-  sops.secrets.nextcloud = {
-    sopsFile = ./secrets/nextcloud.yaml;
-    key = "password";
-    owner = "nextcloud";
-    group = "nextcloud";
-  };
   systemd.tmpfiles.rules = [
     "d /mnt/nextcloud-data/nextcloud 0700 nextcloud nextcloud -"
   ];

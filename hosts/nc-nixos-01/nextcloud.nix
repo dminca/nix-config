@@ -15,7 +15,7 @@
   services.nextcloud = {
     enable = true;
     https = true;
-    package = pkgs.nextcloud33;
+    package = pkgs.nextcloud34;
     maxUploadSize = "1G";
     hostName = "nc.mrbl.dedyn.io";
     datadir = "/mnt/nextcloud-data/nextcloud";

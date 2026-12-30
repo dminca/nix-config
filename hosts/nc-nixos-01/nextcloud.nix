@@ -53,10 +53,6 @@
         user_oidc
         deck
         ;
-      countdown = pkgs.fetchNextcloudApp {
-        inherit ((lib.importJSON ./nextcloud-countdown.pin.json).assets.src) url hash;
-        license = "agpl3Only";
-      };
     };
     extraAppsEnable = true;
     phpOptions = {
